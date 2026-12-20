@@ -221,7 +221,10 @@ static volatile uint32_t* p33_DmaInstance_Handles[0];
      * @brief   DMA Channel Count Register inherited from device header file
      */
     union DMAxCNT_u {
-        struct tagDMA0CNTBITS bits; // Register bit-field
+        // Defined here: the bit-field structure of DMAxCNT is not declared by all device headers
+        struct {
+            uint32_t CNT : 32;      // DMA transaction count
+        } bits;                     // Register bit-field
         uint32_t value;             // 32-bit wide register value
     } __attribute__((packed));      // DMAxCNT: DMA Channel Count Register
     

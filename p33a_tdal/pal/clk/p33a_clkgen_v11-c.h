@@ -29,7 +29,6 @@ static const CLKxGEN_t clkGenConfigClear =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 0U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512
@@ -48,7 +47,6 @@ static const CLKxGEN_t clkGenFpDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 0U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512
@@ -68,7 +66,6 @@ static const CLKxGEN_t clkGenPFrcDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 0U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512
@@ -88,7 +85,6 @@ static const CLKxGEN_t clkGenBFrcDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 0U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512
@@ -107,7 +103,6 @@ static const CLKxGEN_t clkGenBistDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 0U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512
@@ -126,7 +121,6 @@ static const CLKxGEN_t clkGenPwmDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     #if defined (__P33AKMC1__)
       .CLKDIV.bits.INTDIV   = 1,    // divides input clock by 2*n
@@ -152,7 +146,6 @@ static const CLKxGEN_t clkGenAdcDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 5U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512
@@ -171,7 +164,6 @@ static const CLKxGEN_t clkGenDacDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 0U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512
@@ -190,7 +182,6 @@ static const CLKxGEN_t clkGenUartDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 0U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512
@@ -210,7 +201,6 @@ static const CLKxGEN_t clkGenSpiDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 0U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512
@@ -229,7 +219,6 @@ static const CLKxGEN_t clkGenCanDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 5U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512
@@ -249,7 +238,6 @@ static const CLKxGEN_t clkGenPtgDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 1U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512
@@ -268,7 +256,6 @@ static const CLKxGEN_t clkGenBissDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 0U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512
@@ -287,7 +274,6 @@ static const CLKxGEN_t clkGenCcpDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 0U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512
@@ -306,7 +292,6 @@ static const CLKxGEN_t clkGenClcDefault =
     .CLKCON.bits.FSCMEN     = 1U,   // Fail-Safe Clock Monitor enabled
     .CLKCON.bits.EXTCFSEL   = 0U,   // External Clock Fail Event Selection: External clock fail detection module #1
     .CLKCON.bits.EXTCFEN    = 0U,   // External Clock Fail Event disabled
-    .CLKCON.bits.SLEEPDLY   = 8U,   // SLEEPDLY 8 sys_clk delay
 
     .CLKDIV.bits.INTDIV     = 0U,   // divides input clock by 2*n
     .CLKDIV.bits.FRACDIV    = 0U    // fractional divider set = 0/512

@@ -43,7 +43,6 @@ static const PLL_t pllFrequency200v500Mhz =
     
     .PLLCON.bits.RIS = 0U,          // stop in Sleep mode
     .PLLCON.bits.SIDL = 0U,         // Run in IDLE mode
-    .PLLCON.bits.OE = 0U,           // disable frequency output pin
     .PLLCON.bits.ON = 1U,           // keep oscillator disabled (will be enabled later)
     .PLLCON.bits.EXTCFEN = 0U,      // External Clock Fail Event disabled
     .PLLCON.bits.EXTCFSEL = 0U,     // External Clock Fail Event Selection: External clock fail detection module #1
@@ -65,7 +64,6 @@ static const PLL_t pllFrequency320v800Mhz =
 
     .PLLCON.bits.RIS = 0U,          // stop in Sleep mode
     .PLLCON.bits.SIDL = 0U,         // Run in IDLE mode
-    .PLLCON.bits.OE = 0U,           // disable frequency output pin
     .PLLCON.bits.ON = 1U,           // keep oscillator disabled (will be enabled later)
     .PLLCON.bits.EXTCFEN = 0U,      // External Clock Fail Event disabled
     .PLLCON.bits.EXTCFSEL = 0U,     // External Clock Fail Event Selection: External clock fail detection module #1
