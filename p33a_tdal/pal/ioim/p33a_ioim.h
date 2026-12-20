@@ -1,6 +1,7 @@
 /* 
  * @file    p33a_ioim.h
  * @see     p33a_ioim-d.h
+ * @brief   I/O Integrity Monitor (IOIM) peripheral register access functions
  * @author  A71596
  * @date    May 15, 2024
  */

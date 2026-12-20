@@ -1,8 +1,9 @@
 /* 
- * File:   p33a_uart.h
- * Author: M91406
+ * @file    p33a_uart.h
+ * @brief   UART communication driver (UART instance with DMA transfers and pin assignments)
+ * @author  M91406
  *
- * Created on February 19, 2026, 4:29 PM
+ * @date    February 19, 2026, 4:29 PM
  */
 
 #ifndef P33A_UART_H

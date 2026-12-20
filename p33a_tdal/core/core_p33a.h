@@ -1,5 +1,6 @@
 /* 
  * @file    core_p33a.h
+ * @brief   dsPIC33A CPU core properties (word size, FPU and DSP presence) and compiler keywords
  * @author  M91406
  * @date    August 1, 2025, 12:45 PM
  */

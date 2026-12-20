@@ -1,6 +1,6 @@
 /**
- * @file    p33_dsp.h
- * @see     p33_dsp-d.h
+ * @file    p33a_dsp.h
+ * @see     p33a_dsp-d.h
  * @author  M91406
  * @date    February 19, 2018, 10:21 AM
  * @brief   Driver file for dsPIC33C DSP Configuration SFRs

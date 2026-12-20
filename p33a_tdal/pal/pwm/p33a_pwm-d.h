@@ -1,6 +1,7 @@
 /**
- * @file    p33_pwm-d.h
- * @see     p33_pwm.h, p33_pwm-f.h
+ * @file    p33a_pwm-d.h
+ * @see     p33a_pwm.h, p33a_pwm-f.h
+ * @brief   High-Resolution PWM peripheral register abstraction data type declarations
  * @author  M91406
  */
 

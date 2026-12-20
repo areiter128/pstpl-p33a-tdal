@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_dsp-d.h
- * @see	    p33_dsp.h, p33_dsp-f.h
+ * @file    p33a_dsp-d.h
+ * @see	    p33a_dsp.h, p33a_dsp-f.h
  * @brief   Digital Signal Processor Driver Module peripheral register abstraction data type declarations
  * @author  M91406
  * @details

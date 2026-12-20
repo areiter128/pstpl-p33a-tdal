@@ -20,7 +20,7 @@
  */
 
 /* 
- * @file    p33_pinmap.h   
+ * @file    p33a_pinmap.h   
  * @author  M91406
  * @brief   Target device pin mapping header file
  * @version 1.0.4

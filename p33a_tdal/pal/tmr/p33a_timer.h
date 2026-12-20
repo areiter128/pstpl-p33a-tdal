@@ -1,6 +1,7 @@
 /**
- * @file    p33_timer.h
- * @see     p33_timer-d.h
+ * @file    p33a_timer.h
+ * @see     p33a_timer-d.h
+ * @brief   Timer peripheral register access functions
  * @author  M91406
  */
 

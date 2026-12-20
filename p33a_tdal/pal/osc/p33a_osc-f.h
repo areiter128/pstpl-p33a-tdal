@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_osc-f.h
- * @see     p33_osc.h
+ * @file    p33a_osc-f.h
+ * @see     p33a_osc.h
  * @brief   Oscillator register abstraction enumeration declarations
  * @author  M91406
  */

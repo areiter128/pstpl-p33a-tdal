@@ -20,8 +20,8 @@
  */
 
 /* 
- * @file    p33_adcan-f.h
- * @see     p33_adcan.h, p33_adcan-d.h
+ * @file    p33a_adcan-f.h
+ * @see     p33a_adcan-d.h
  * @author  M91406
  * @brief   Analog input register flag enumerations declarations
  * @date    July 24, 2023

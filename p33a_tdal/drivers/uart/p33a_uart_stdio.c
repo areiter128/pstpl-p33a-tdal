@@ -1,3 +1,7 @@
+/*
+ * @file    p33a_uart_stdio.c
+ * @brief   Standard I/O (printf) redirection to a UART instance
+ */
 #include <xc_tdal.h>
 
 static volatile int p33_Uart_StdioPort = 0;

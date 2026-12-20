@@ -1,6 +1,6 @@
 /**
- * @file    p33_pll.h
- * @see     p33_pll-d.h
+ * @file    p33a_pll.h
+ * @see     p33a_pll-d.h
  * @brief   Oscillator PLL instances register access interface
  * @author  M91406
  * @date    December 27, 2023

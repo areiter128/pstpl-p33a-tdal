@@ -20,8 +20,8 @@
  */
 
 /**
- * @file   p33_timer-d.h
- * @see    p33_timer.h
+ * @file   p33a_timer-d.h
+ * @see    p33a_timer.h
  * @author I62419
  * @brief  Standard Timer Module special function register abstraction data type declarations
  * @details

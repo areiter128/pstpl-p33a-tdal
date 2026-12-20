@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_pmd-d.h
- * @see     p33_pmd.h
+ * @file    p33a_pmd-d.h
+ * @see     p33a_pmd.h
  * @author  I62419
  * @brief   Peripheral Module Disable Module register abstraction data type declarations
  * @details

@@ -1,6 +1,5 @@
 /**
- * @file    p33_pps.h
- * @see     p33_pps-d.h
+ * @file    p33a_pps.h
  * @author  M91406
  * @date    July 7, 2016
  * @brief   Generic Peripheral Pin Select (PPS) Driver Module

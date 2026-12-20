@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33a_spi.h
- * @see     p33a_spi.c
+ * @file    p33a_spi-d.h
+ * @see     p33a_spi.h
  * @brief   Serial Peripheral Interface (SPI) Driver Module peripheral register abstraction data type declarations
  * @author  A71596
  * @details

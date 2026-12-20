@@ -1,5 +1,6 @@
 /* 
  * @file   p33a_mc1.h
+ * @brief  Device family identification and peripheral versions of dsPIC33AK MC1 devices
  * @author M91406
  *
  * @date    February 16, 2026, 6:01 PM

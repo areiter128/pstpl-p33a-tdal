@@ -1,5 +1,6 @@
 /** 
  * @file    p33a_pwm_v3-f.h
+ * @brief   High-Resolution PWM version 3 peripheral register bit-field masks, positions and values
  * @author  M91406
  * @date    February 16, 2026, 12:00 PM
  */

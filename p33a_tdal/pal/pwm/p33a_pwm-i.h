@@ -1,5 +1,6 @@
 /* 
- * @file    p33a-pwm-i.h
+ * @file    p33a_pwm-i.h
+ * @brief   High-Resolution PWM peripheral instance register handles of the device
  * @author  M91406
  * @date    February 16, 2026, 11:29 AM
  */

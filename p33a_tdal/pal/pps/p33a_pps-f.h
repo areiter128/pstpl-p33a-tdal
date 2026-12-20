@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_pps-d.h
- * @see     p33_pps.h
+ * @file    p33a_pps-f.h
+ * @see     p33a_pps.h
  * @author  M91406
  * @brief   Peripheral Pin Select (PPS) register abstraction data type declarations
  * @details

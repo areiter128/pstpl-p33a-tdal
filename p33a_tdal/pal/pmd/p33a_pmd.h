@@ -1,6 +1,6 @@
 /**
- * @file    p33_pmd.h
- * @see     p33_pmd-d.h
+ * @file    p33a_pmd.h
+ * @see     p33a_pmd-d.h
  * @brief   Peripheral Module Disable Module register access interface
  * @author  M91406
  */

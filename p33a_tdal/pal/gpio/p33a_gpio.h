@@ -20,7 +20,7 @@
  */
 
 /* 
- * @file    p33_gpio.h
+ * @file    p33a_gpio.h
  * @author  M91406
  * @brief   Device pin object class data type declarations
  */

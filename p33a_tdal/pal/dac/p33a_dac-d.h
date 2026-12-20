@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_dac-d.h
- * @see     p33_dac.h
+ * @file    p33a_dac-d.h
+ * @see     p33a_dac.h
  * @brief   Digital-To-Analog Converter Driver Module peripheral register abstraction data type declarations
  * @author  M91406
  * @details

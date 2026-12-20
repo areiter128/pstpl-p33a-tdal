@@ -1,5 +1,6 @@
 /* 
  * @file   p33a_mc25.h
+ * @brief  Device family identification and peripheral versions of dsPIC33AK MC2/MC5 devices
  * @author M91406
  *
  * @date    February 16, 2026, 6:03 PM

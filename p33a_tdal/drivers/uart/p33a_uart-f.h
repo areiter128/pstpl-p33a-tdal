@@ -1,5 +1,6 @@
 /* 
  * @file    p33a_uart-f.h
+ * @brief   UART communication driver instance enumeration
  * @author  M91406
  * @date    February 26, 2026, 1:58 PM
  */

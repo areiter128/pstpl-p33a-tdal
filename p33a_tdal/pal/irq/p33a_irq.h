@@ -1,6 +1,6 @@
 /**
- * @file    p33_irq.h
- * @see     p33_irq-d.h
+ * @file    p33a_irq.h
+ * @see     p33a_irq-d.h
  * @brief   Interrupt Controller SFR access interface
  * @author  M91406
  */

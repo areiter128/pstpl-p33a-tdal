@@ -1,5 +1,6 @@
 /* 
  * @file   p33a_cbg.h
+ * @brief  Current Bias Generator (CBG) peripheral register access functions
  * @author A73564
  *
  * @date    June 13, 2024, 9:13 AM

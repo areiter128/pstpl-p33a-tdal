@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_fmgr-d.h
- * @see     p33_fmgr.h
+ * @file    p33a_fmgr-d.h
+ * @see     p33a_fmgr.h
  * @brief   System Clock Manager data type declarations
  * @author  M91406
  */

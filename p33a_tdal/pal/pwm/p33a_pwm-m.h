@@ -1,5 +1,6 @@
 /* 
- * @file   p33a_pwm-a.h
+ * @file   p33a_pwm-m.h
+ * @brief  High-Resolution PWM peripheral instance access macros and inline functions
  * @author M91406
  *
  * @date    February 16, 2026, 11:40 AM

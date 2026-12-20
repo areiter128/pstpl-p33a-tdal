@@ -1,6 +1,6 @@
 /**
- * @file    p33_osc.h
- * @see     p33_osc-d.h
+ * @file    p33a_osc.h
+ * @see     p33a_osc-d.h
  * @brief   Oscillator register access interface
  * @author  M91406
  * @date    October 27, 2017

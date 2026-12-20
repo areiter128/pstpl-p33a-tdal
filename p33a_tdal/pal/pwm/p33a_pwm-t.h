@@ -1,5 +1,6 @@
 /* 
  * @file   p33a_pwm-t.h
+ * @brief  High-Resolution PWM peripheral register group data types (PWM version 3 and 4)
  * @author M91406
  *
  * @date    February 16, 2026, 12:17 PM

@@ -21,7 +21,7 @@
 
 /* 
  * @file    p33a_adcan-d.h
- * @see     p33a_adcan.h, p33a_adcan-f.h
+ * @see     p33a_adcan-f.h, p33a_adcan-f.h
  * @author  A71596
  * @brief   Analog input declaration data type declarations
  * @date    April 4, 2023

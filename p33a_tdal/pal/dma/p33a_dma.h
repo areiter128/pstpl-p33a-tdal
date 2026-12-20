@@ -1,6 +1,7 @@
 /**
- * @file    p33_dma.c
- * @see     p33_dma.h
+ * @file    p33a_dma.h
+ * @see     p33a_dma-d.h
+ * @brief   Direct Memory Access (DMA) peripheral register access functions
  * @author  M91406
  * @date    June 3, 2020, 3:41 PM
  */

@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_irq-d.h
- * @see     p33_irq.h
+ * @file    p33a_irq-d.h
+ * @see     p33a_irq.h
  * @brief   Interrupt Controller SFR abstraction data type declarations header file
  * @author  M91406
  * @date    September 26, 2022

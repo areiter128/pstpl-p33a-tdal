@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_sent-d.h
- * @see     p33_sent.h
+ * @file    p33a_sent-d.h
+ * @see     p33a_sent.h
  * @brief   Single-Edge Nibble Transmission (SENT) Driver Module peripheral register abstraction data type declarations
  * @author  A69612
  * @details

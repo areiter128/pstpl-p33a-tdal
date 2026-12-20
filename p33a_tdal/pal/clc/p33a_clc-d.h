@@ -22,7 +22,7 @@
     
 /**
  * @file    p33a_clc-d.h
- * @see     p33a_clc-d.c
+ * @see     p33a_clc.h
  * @brief   Configurable Logic Cell (CLC) Driver Module & Generator Instances peripheral register abstraction data type declarations
  * @author  A72333
  * @date    December 14, 2022

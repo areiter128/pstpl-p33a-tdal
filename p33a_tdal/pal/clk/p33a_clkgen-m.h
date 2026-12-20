@@ -1,5 +1,6 @@
 /* 
  * @file    p33a_clkgen-m.h
+ * @brief   Clock Generator (CLKGEN) instance access macros and inline functions
  * @author  M91406
  * @date    February 16, 2026, 7:42 PM
  */

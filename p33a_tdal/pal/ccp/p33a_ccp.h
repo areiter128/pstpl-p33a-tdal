@@ -1,6 +1,6 @@
 /**
- * @file    p33_ccp.h
- * @see     p33_ccp-d.h
+ * @file    p33a_ccp.h
+ * @see     p33a_ccp-d.h
  * @brief   Capture Compare (CCP) peripheral register access functions
  * @author  M91406
  * @date    May 18, 2019, 1:51 PM

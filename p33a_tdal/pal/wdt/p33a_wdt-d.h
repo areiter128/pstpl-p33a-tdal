@@ -21,7 +21,7 @@
 
 /**
  * @file    p33a_wdt-d.h
- * @see     p33a_wdt-d.c
+ * @see     p33a_wdt.h
  * @brief   Watchdog Timer peripheral register abstraction data type declarations
  * @author  A73564
  * @details

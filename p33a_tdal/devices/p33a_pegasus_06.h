@@ -1,5 +1,5 @@
 /*
- * @file    p33a-pegasus-06.h
+ * @file    p33a_pegasus_06.h
  * @author  M91406
  * @brief   64-pin Pegasus pin mapping header file
  * @version 1.0.5

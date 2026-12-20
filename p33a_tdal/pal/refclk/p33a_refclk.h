@@ -1,6 +1,7 @@
 /**
- * @file    p33c_refclk.h
- * @see     p33c_refclk-d.h
+ * @file    p33a_refclk.h
+ * @see     p33a_refclk-d.h
+ * @brief   Reference Clock Output (REFCLK) peripheral register access functions
  * @author  M91406
  * @date    October 20, 2022
  */
@@ -14,7 +15,7 @@
  * PRIVATE DEFINES
  * ************************************************************************************************/
 
-#include "p33c_refclk-d.h" // include peripheral abstraction driver header file
+#include "p33a_refclk-d.h" // include peripheral abstraction driver header file
 
 /* ************************************************************************************************
  * PRIVATE DEFINES

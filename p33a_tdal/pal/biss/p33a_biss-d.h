@@ -20,10 +20,10 @@
  */
 
 /* 
- * @@file   p33a_biss-d.h
- * @see:    p33a_biss.h
- * @brief:  Bidirectional Serial Synchronous Module peripheral register abstraction data type declarations 
- * @@author A71596
+ * @file   p33a_biss-d.h
+ * @see    p33a_biss.h
+ * @brief  Bidirectional Serial Synchronous Module peripheral register abstraction data type declarations 
+ * @author A71596
  * 
  */
 

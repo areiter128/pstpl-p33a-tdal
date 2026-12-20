@@ -20,7 +20,7 @@
  */
 
 /**
- * @file    p33_macros.h
+ * @file    p33a_macros.h
  * @brief   Header files providing inline assembly macros for basic CPU instructions
  * @author  M91406
  */

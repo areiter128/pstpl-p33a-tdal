@@ -1,6 +1,6 @@
 /**
- * @file    p33_clkgen.h
- * @see     p33_clkgen-d.h
+ * @file    p33a_clkgen.h
+ * @see     p33a_clkgen-d.h
  * @brief   Clock Generator register access interface
  * @author  M91406
  * @date    December 27, 2023

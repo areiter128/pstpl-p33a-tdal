@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33c_refclk-d.h
- * @see     p33c_refclk.h
+ * @file    p33a_refclk-d.h
+ * @see     p33a_refclk.h
  * @brief   Reference Oscillator Register Abstraction Data Type Declarations
  * @author  M91406
  * @date    October 20, 2022

@@ -1,6 +1,7 @@
 /**
- * @file    p33_dac.h
- * @see     p33_dac-d.h
+ * @file    p33a_dac.h
+ * @see     p33a_dac-d.h
+ * @brief   Digital-To-Analog Converter (DAC) peripheral register access functions
  * @author  M91406
  * @date    March 12, 2019
  */

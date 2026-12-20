@@ -1,6 +1,6 @@
 /**
- * @file    p33_clkgen.h
- * @see     p33_clkgen-d.h
+ * @file    p33a_clkgen_v10-c.h
+ * @see     p33a_clkgen-d.h
  * @brief   Clock Generator register access interface
  * @author  M91406
  * @date    December 27, 2023
@@ -16,7 +16,7 @@
 #ifdef  __P33A_CLKGEN_V10
 
 #include "p33a_clkgen-d.h" // include clock generator peripheral abstraction driver header file
-#include "../p33a_fmgr-f.h"   // include system clock flags header file
+#include "../../drivers/fmgr/p33a_fmgr-f.h"   // include system clock flags header file
 
 /*************************************************************************************************
  * PRIVATE DEFINES

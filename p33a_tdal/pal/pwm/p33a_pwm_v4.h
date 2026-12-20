@@ -1,5 +1,6 @@
 /**
  * @file    p33a_pwm_v4.h
+ * @brief   High-Resolution PWM version 4 peripheral register access functions
  * @author  M91406
  * @date    February 15, 2026, 7:54 PM
  */

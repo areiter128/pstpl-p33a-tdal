@@ -1,5 +1,6 @@
 /* 
  * @file    p33a_pwm_v4-f.h
+ * @brief   High-Resolution PWM version 4 peripheral register bit-field masks, positions and values
  * @author  M91406
  * @date    February 14, 2026, 4:14 PM
  */

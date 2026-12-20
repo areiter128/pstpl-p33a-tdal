@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_wdt-f.h
- * @see	    p33_wdt.h, p33_wdt-d.h
+ * @file    p33a_wdt-f.h
+ * @see	    p33a_wdt.h, p33a_wdt-d.h
  * @brief   Watchdog Timer Driver Module peripheral register flag declarations
  * @author  A73564
  * @details

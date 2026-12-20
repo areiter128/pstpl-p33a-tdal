@@ -1,5 +1,6 @@
 /* 
  * @file   p33a_uref.h
+ * @brief  Voltage Reference (UREF) peripheral register access functions
  * @author A73564
  *
  * @date    June 14, 2024, 8:47 AM

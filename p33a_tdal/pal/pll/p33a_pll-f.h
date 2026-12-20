@@ -21,6 +21,7 @@
 
 /* 
  * @file    p33a_pll-f.h
+ * @brief   Phase-Locked Loop (PLL) clock source enumerations
  * @author  M91406
  * @date    April 25, 2024
  */

@@ -1,5 +1,5 @@
 /*
- * @file    p33a-perseus-06.h
+ * @file    p33a_perseus_06.h
  * @author  M91406
  * @brief   64-pin Perseus pin mapping header file
  * @version 1.0.12

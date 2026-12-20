@@ -1,4 +1,7 @@
-
+/*
+ * @file    p33a_typedef.h
+ * @brief   CPU independent integer data types (word-size dependent uint_t, int_t, UInt, Int)
+ */
 #ifndef EXTINT_H
 #define EXTINT_H
 

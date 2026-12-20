@@ -1,5 +1,6 @@
 /* 
  * @file   p33a_dmt.h
+ * @brief  Deadman Timer (DMT) peripheral register access functions
  * @author A73564
  *
  * @date    June 10, 2024, 2:15 PM

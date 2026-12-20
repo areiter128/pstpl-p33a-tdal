@@ -22,7 +22,7 @@
     
 /**
  * @file    p33a_dmt-d.h
- * @see     p33a_dmt-d.c
+ * @see     p33a_dmt.h
  * @brief   Deadman Timer peripheral register abstraction data type declarations
  * @author  A73564
  * @details

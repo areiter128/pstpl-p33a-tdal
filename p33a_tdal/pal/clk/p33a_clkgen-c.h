@@ -1,5 +1,6 @@
 /* 
  * @file   p33a_clkgen-c.h
+ * @brief  Clock Generator (CLKGEN) configuration (placeholder, no declarations)
  * @author M91406
  *
  * @date    February 16, 2026, 7:29 PM

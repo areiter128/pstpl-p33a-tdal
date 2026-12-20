@@ -1,5 +1,6 @@
 /* 
- * @file   p33a_pwm_upb_v4-d.h
+ * @file   p33a_pwm_v3-d.h
+ * @brief  High-Resolution PWM version 3 peripheral register abstraction data type declarations
  * @author M91406
  *
  * @date    February 15, 2026, 9:54 PM

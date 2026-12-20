@@ -1,6 +1,6 @@
 /**
- * @file    p33_fmgr.h
- * @see     p33_fmgr-d.h
+ * @file    p33a_fmgr.h
+ * @see     p33a_fmgr-d.h
  * @brief   System Frequency Manager access functions
  * @author  M91406
  * @date    December 15, 2022

@@ -21,7 +21,7 @@
 
 /**
  * @file    p33a_uref-d.h
- * @see     p33a_uref-d.c
+ * @see     p33a_uref.h
  * @brief   UREF Reference Output peripheral register abstraction data type declarations
  * @author  A73564
  * @details

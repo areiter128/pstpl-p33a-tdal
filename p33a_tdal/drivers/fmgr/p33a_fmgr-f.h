@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_fmgr-f.h
- * @see     p33_fmgr.h, p33_fmgr-d.h
+ * @file    p33a_fmgr-f.h
+ * @see     p33a_fmgr.h, p33a_fmgr-d.h
  * @brief   System Frequency Manager flags declarations
  * @author  M91406
  */

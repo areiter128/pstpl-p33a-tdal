@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_clkgen-f.h
- * @see	    p33_clkgen.h, p33_clkgen-d.h
+ * @file    p33a_clkgen-f.h
+ * @see	    p33a_clkgen.h, p33a_clkgen-d.h
  * @brief   Clock generator peripheral register flag declarations
  * @author  M91406
  * @details

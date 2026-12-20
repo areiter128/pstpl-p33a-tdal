@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_pll-d.h
- * @see     p33_pll.h
+ * @file    p33a_pll-d.h
+ * @see     p33a_pll.h
  * @brief   Oscillator PLL register abstraction data type declarations
  * @author  M91406
  */

@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_port-d.h
- * @see     p33_port.h
+ * @file    p33a_port-d.h
+ * @see     p33a_port.h
  * @brief   Device Port Instance register abstraction data type declarations
  * @author  M91406
  * @details

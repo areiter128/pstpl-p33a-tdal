@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_pga-d.h
- * @see     p33_pga.h
+ * @file    p33a_pga-d.h
+ * @see     p33a_pga.h
  * @brief   Programmable Gain Amplifier Driver Module peripheral register abstraction data type declarations
  * @author  M91406
  * @details 

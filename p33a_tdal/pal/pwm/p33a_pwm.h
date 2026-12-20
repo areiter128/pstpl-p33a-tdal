@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_pwm.h
- * @see     p33_pwm-d.h, p33_pwm-i.h, p33_pwm-m.h
+ * @file    p33a_pwm.h
+ * @see     p33a_pwm-d.h, p33a_pwm-i.h, p33a_pwm-m.h
  * @author  M91406
  * @brief   High-Resolution SMPS PWM Module & Generator Instances register abstraction data type declarations
  * @details

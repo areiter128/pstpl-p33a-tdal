@@ -1,5 +1,6 @@
 /* 
  * @file    p33a_clkgen-i.h
+ * @brief   Clock Generator (CLKGEN) instance register handles of the device
  * @author  M91406
  * @date    February 16, 2026, 7:30 PM
  */

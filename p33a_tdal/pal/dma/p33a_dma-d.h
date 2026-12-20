@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_dma-d.h
- * @see     p33_dma.h
+ * @file    p33a_dma-d.h
+ * @see     p33a_dma.h
  * @brief   Direct Memory Access Driver Module peripheral register abstraction data type declarations
  * @author  M91406
  * @details

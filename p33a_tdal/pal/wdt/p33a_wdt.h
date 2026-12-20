@@ -1,5 +1,6 @@
 /* 
  * @file   p33a_wdt.h
+ * @brief  Watchdog Timer (WDT) peripheral register access functions
  * @author A73564
  *
  * @date    June 11, 2024, 2:41 PM

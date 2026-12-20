@@ -1,6 +1,7 @@
 /**
- * @file    p33_crc.h
- * @see     p33_crc-d.h
+ * @file    p33a_crc.h
+ * @see     p33a_crc-d.h
+ * @brief   Cyclic Redundancy Check (CRC) peripheral register access functions
  * @author  M91406
  * @date    April 8, 2020
  */

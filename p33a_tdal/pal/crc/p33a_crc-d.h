@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_crc-d.h
- * @see     p33_crc.h
+ * @file    p33a_crc-d.h
+ * @see     p33a_crc.h
  * @brief   Generic Cyclic Redundancy Check peripheral register abstraction data type declarations
  * @author  M91406
  * @details

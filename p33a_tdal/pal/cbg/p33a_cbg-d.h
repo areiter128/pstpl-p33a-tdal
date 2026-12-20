@@ -21,7 +21,7 @@
 
 /**
  * @file    p33a_cbg-d.h
- * @see     p33a_cbg-d.c
+ * @see     p33a_cbg.h
  * @brief   Current Bias Generator peripheral register abstraction data type declarations
  * @author  A73564
  * @details

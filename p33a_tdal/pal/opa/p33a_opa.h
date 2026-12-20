@@ -1,6 +1,7 @@
 /**
- * @file    p33_opa.h
- * @see     p33_opa-d.h
+ * @file    p33a_opa.h
+ * @see     p33a_opa-d.h
+ * @brief   Operational Amplifier (OPA) peripheral register access functions
  * @author  M91406
  */
 

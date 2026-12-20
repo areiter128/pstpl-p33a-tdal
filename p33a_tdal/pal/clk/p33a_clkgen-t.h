@@ -1,5 +1,6 @@
 /* 
  * @file   p33a_clkgen-t.h
+ * @brief  Clock Generator (CLKGEN) instance register group data types
  * @author M91406
  *
  * @date    February 16, 2026, 7:35 PM

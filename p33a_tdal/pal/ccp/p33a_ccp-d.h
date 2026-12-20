@@ -20,8 +20,8 @@
  */
 
 /**
- * @file    p33_ccp-d.h
- * @see     p33_ccp.h
+ * @file    p33a_ccp-d.h
+ * @see     p33a_ccp.h
  * @brief   Capture Compare (CCP) peripheral register abstraction data type declarations
  * @author  I62419
  * @details

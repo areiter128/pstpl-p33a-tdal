@@ -1,6 +1,7 @@
 /**
  * @file    p33a_biss.h
  * @see     p33a_biss-d.h
+ * @brief   Bidirectional Serial Synchronous (BiSS) peripheral register access functions
  * @author  A71596
  * @date    June 4, 2024
  */
