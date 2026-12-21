@@ -21,7 +21,6 @@
     #define __P33AKMC__                     // Device peripheral subset
     #define __P33AKMC1__                    // Device family name
 
-    #define __P33A_CLKGEN_V10               // Clock Generator version 1.0
     #define __P33A_PWM_V3                   // PWM peripheral version 3
 
     #if   defined (__dsPIC33AK32MC102__) || defined (__dsPIC33AK64MC102__) || defined (__dsPIC33AK128MC102__)

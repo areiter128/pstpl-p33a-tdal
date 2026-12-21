@@ -16,11 +16,7 @@
 #include "p33a_clkgen-t.h" // include clock generator peripheral abstraction driver header file
 #include "p33a_clkgen-m.h" // include clock generator macro header file
 
-#ifdef __P33A_CLKGEN_V10    // Clock Generator version 1.0
-#include "p33a_clkgen_v10-c.h"  // include configuration templates for clock generator version 1.0
-#elif defined (__P33A_CLKGEN_V11)
-#include "p33a_clkgen_v11-c.h"  // include configuration templates for clock generator version 1.1
-#endif
+#include "p33a_clkgen-c.h"   // include configuration templates of the clock generators
 
 /* ============================================================================== */
 /* ============================================================================== */

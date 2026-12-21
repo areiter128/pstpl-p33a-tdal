@@ -37,8 +37,6 @@
 
 #include "p33a_clkgen-f.h" // include clock generator peripheral abstraction driver flags header file
 
-#ifndef CLKxGEN_s
-
     /***********************************************************************************
      * @addtogroup  p33a-tdal-clkgen-inheritance
      * @extends     CLKxGEN_s 
@@ -73,7 +71,6 @@
         CLKxDIV_t CLKDIV;                   ///< CLKxDIV: Clock Generator Divider Register
     } __attribute__((aligned));             ///< CLKxGEN: Clock Generator Instance Register Group
        
-#endif /* End of CLKxGEN_s */
 #endif /* End of P33A_CLOCKGEN_SFR_DECLARATIONS_H */
 
 // __________________________

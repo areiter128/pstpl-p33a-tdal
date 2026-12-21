@@ -27,7 +27,6 @@
     #define __P33AKMC25__                   // Device peripheral subset
     #define __P33AKMX25__                   // Device family name
 
-    #define __P33A_CLKGEN_V11               // Clock Generator version 1.1
     #define __P33A_PWM_V4                   // PWM peripheral version FEP v4
     #define __P33A_UREF                     // Universal Voltage Reference feature
 
